@@ -13,23 +13,24 @@
 </header>
 <main>
 <h1>Mochi Shop<br><span class="sub">Privacy Policy</span></h1>
-<p class="date">Effective date: 2026-12-24 (What changed: added the quantity and country of purchase to order details, and how long an unconfirmed order is kept. Previous version: 2026-12-08)</p>
+<p class="date">Effective date: 2026-12-25 (What changed: added the information the app sends to our server to check purchases, and how long it is kept. Previous version: 2026-12-24)</p>
 <section>
 <h2>Introduction</h2>
 <p><strong>RiverMountain Studio</strong> ("we") handles information in the game "Mochi Shop" (말랑 떡집, Android and iOS, "the app") as follows.</p>
 </section>
 <section>
 <h2>1. What we receive</h2>
-<p>There is no sign-up or login, and we do not collect your name, phone number, contacts or photos. We receive your email address only if you write to us. Our server (Amazon Web Services, Seoul) receives only these two things.</p>
+<p>There is no sign-up or login, and we do not collect your name, phone number, contacts or photos. We receive your email address only if you write to us. Our server (Amazon Web Services, Seoul) receives only these three things.</p>
 <ul>
 <li><strong>Update and notice check:</strong> when you open or come back to the app, it asks whether there is a new version or a notice. It sends only the app name and the platform (Android or iOS). Your IP address reaches the server as part of the internet connection, but we do not store it.</li>
+<li><strong>Purchase check:</strong> when you buy one of the products named in section 5, the app sends purchase check information, so that one payment is not granted twice and what a refunded payment granted can be taken back (section 5).</li>
 <li><strong>Order notices:</strong> when there is a payment or refund, Google and Apple tell us the order details, such as the product, time, price and currency (section 5).</li>
 </ul>
 <p>For ads (section 3), Google may process information from your device. We do not sell your information.</p>
 </section>
 <section>
 <h2>2. Data kept only on your device</h2>
-<p>To let you continue the game, the app stores the following in its private storage on your device. It is not sent to us.</p>
+<p>To let you continue the game, the app stores the following in its private storage on your device. It is not sent to us, except for the purchase check information described in section 5.</p>
 <ul>
 <li>Progress (levels, stars and records, coins, hearts and items, collection, attendance and wheel, shelf and decorations)</li>
 <li>Items you bought and recent transaction numbers (so the same purchase is not given twice)</li>
@@ -62,8 +63,10 @@
 <p>Payments are processed by the Apple App Store on iPhone and by Google Play on Android. We never receive your card number or other payment method details.</p>
 <ul>
 <li><strong>Refunds:</strong> ask the store where you bought. For iPhone, use <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>. For Android, see <a href="https://support.google.com/googleplay/answer/2479637?hl=en" rel="noopener">Google Play refunds</a>. Refunded items may be locked again in the app.</li>
-<li>The app checks what you bought with the purchase list the App Store or Google Play provides, and keeps the result only on your device. After reinstalling, tap Restore purchases in the settings with the same store account. Items that are used up, such as coins, hearts and items, are not restored.</li>
-<li>The app does not send purchase information to our server. Instead, Google and Apple tell our server the order details (product, quantity, time, price, currency, country of purchase and whether it was refunded), which we keep, with the order number turned into a hash (a value that is hard to turn back), as long as needed to confirm payments and for accounting. For Android purchases we also store the purchase token or order number in its original form briefly while the payment or order is being confirmed, and delete it afterwards (after 60 days at most if it cannot be confirmed). We do not store the buyer's name, email or card details.</li>
+<li>The app checks what you bought with the purchase list the App Store or Google Play provides, and keeps the result on your device. After reinstalling, tap Restore purchases in the settings with the same store account. Items that are used up, such as coins, hearts and items, are not restored.</li>
+<li>When you buy something that contains coins or items and gets used up, the app sends the following to our server (Amazon Web Services, Seoul) over an encrypted connection, so that one payment is not granted twice and what a refunded payment granted can be taken back: the app name, the store, the product and the amount granted, the payment check values (Google Play: order number and purchase token; App Store: transaction ID), and a per-purchase check value calculated from a random value made on your device. The random value itself and your name, email and card details are not sent to our server. The server asks Google about the payment with the purchase token. When you open or return to the app, it sends the app name, the store and hashes of the purchases noted on your device to ask whether any were refunded. Your IP address reaches the server as part of the connection; we use it only to limit excessive requests.</li>
+<li>In these purchase-check and refund records, order numbers, purchase tokens and transaction IDs are turned into hashes (values that are hard to turn back) and kept with the product, amount granted, time and refund status. We keep them as Korean e-commerce law requires for payment and delivery records (5 years, Enforcement Decree of the Act on Consumer Protection in Electronic Commerce, Article 6), and they are deleted automatically once 5 years have passed since they were last updated (deletion may take a few days). They contain no name or device ID, so they remain after you delete the app. For a request about a specific purchase we need the store order number, and we may not be able to find an App Store purchase from the order number alone. While the law requires us to keep these records, we may be unable to delete them even if you ask.</li>
+<li>Separately, Google and Apple tell our server the order details (product, quantity, time, price, currency, country of purchase and whether it was refunded), which we keep, with the order number turned into a hash (a value that is hard to turn back), as long as needed to confirm payments and for accounting. For Android purchases we also store the purchase token or order number in its original form briefly while the payment or order is being confirmed, and delete it afterwards (after 60 days at most if it cannot be confirmed). We do not store the buyer's name, email or card details.</li>
 </ul>
 </section>
 <section>
